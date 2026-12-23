@@ -1269,3 +1269,15 @@ body[data-theme] .sidebar-logo .brand-diamond {
   line-height: 1;
   color: var(--t-accent, #d4a359);
 }
+
+.topic-image-preview {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 220px; /* or 340px if you want larger diagrams */
+    object-fit: contain;
+    margin-top: 0.65rem;
+    border-radius: 8px;
+    border: 1px solid var(--t-border, #e2e0d8);
+  }

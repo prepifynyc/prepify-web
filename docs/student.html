@@ -643,6 +643,10 @@
 
     // --- Question Rendering, State Capture & Grading ---
     function renderInteractiveQuestionHTML(q, prefix, savedResponse) {
+      const imageHTML = q.config?.topicImage
+      ? `<img src="${q.config.topicImage}" alt="Question diagram" class="topic-image-preview" style="max-height:360px; margin:0 auto 1rem;" />`
+      : '';
+
       if (q.type === 'multiple_choice') {
         const options = q.config?.options || [];
         return `

@@ -301,12 +301,16 @@
       stroke-width: 3;
     }
     .topic-image-preview {
-      margin-top: 0.65rem;
-      max-height: 220px;
-      border-radius: 8px;
-      border: 1px solid var(--t-border, #e2e0d8);
-      display: block;
-    }
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 220px; /* or 340px if you want larger diagrams */
+    object-fit: contain;
+    margin-top: 0.65rem;
+    border-radius: 8px;
+    border: 1px solid var(--t-border, #e2e0d8);
+  }
   </style>
 </head>
 <body class="app-shell">
@@ -1156,7 +1160,7 @@
       <div id="modalQMeta" class="preview-meta-bar"></div>
       <div id="modalQBody" class="preview-canvas"></div>
       <div id="modalQExplanation" class="explanation-preview"></div>
-    </div>
+    </dwiv>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
